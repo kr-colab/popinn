@@ -1,3 +1,4 @@
+from .bspline import BSpline, BSplineCoords
 from .eval import eval_grid, eval_grid_flat_aux
 from .loss import AbstractWeights, FixedWeights, Loss, ResidualTerm
 from .models import (
@@ -28,6 +29,8 @@ __all__ = [
     "AbstractSampler",
     "AbstractWeights",
     "AdamConfig",
+    "BSpline",
+    "BSplineCoords",
     "DeepONet",
     "FixedWeights",
     "LBFGSConfig",
